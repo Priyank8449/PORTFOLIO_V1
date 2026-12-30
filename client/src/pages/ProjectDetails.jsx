@@ -14,10 +14,10 @@ import {
   Code2,
 } from "lucide-react";
 
-import projects from "../data/projects";
-import projectDetails from "../data/projectDetails";
+import projects from "../data/projects.js";
+import projectDetails from "../data/projectDetails.js";
 
-import useSmoothScroll from "../hooks/useSmoothScroll";
+import useSmoothScroll from "../hooks/useSmoothScroll.js";
 
 function ProjectDetails() {
   const { slug } = useParams();
