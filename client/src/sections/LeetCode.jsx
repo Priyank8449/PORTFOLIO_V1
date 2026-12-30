@@ -12,7 +12,7 @@ import {
   getLeetCodeStats,
 } from "../api/leetcode.api";
 
-import LeetCodeRing from "../components/LeetCodeRing";
+import LeetCodeRing from "../components/LeetcodeRing";
 
 function LeetCode() {
 
