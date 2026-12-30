@@ -1,5 +1,5 @@
 
-import Preloader from "../components/Preloader";
+import Preloader from "../components/PreLoader";
 import Navbar from "../components/Navbar";
 
 import Hero from "../sections/Hero";
