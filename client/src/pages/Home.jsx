@@ -14,6 +14,7 @@ import GitHub from "../sections/GitHub";
 import LeetCode from "../sections/LeetCode";
 import Achievements from "../sections/Achievements";
 import Footer from "../components/Footer";
+import Contact from "../sections/Contact";
 function Home() {
     const [loading, setLoading] = useState(true);
 
@@ -85,16 +86,8 @@ function Home() {
 
             {/* Contact Section */}
 
-            <div
-                id="contact"
-                data-section
-                data-theme="dark"
-                className="min-h-screen bg-dark text-cream flex items-center justify-center"
-                >
-                <h2 className="font-heading text-[10vw]">
-                    Let's Connect.
-                </h2>
-            </div>
+            <Contact/>
+
             {/* Contact Section */}
 
             <Footer/>
